@@ -5,11 +5,11 @@ This app worked fine on Windows. However, when I cloned the repo under Vagrant o
 Because of this bug rake db:seed din´t work (while rake db:migrate was fine), so no database in the views. 
 
 The solution that helped:
-`rake db:drop`
-`rake db:create`
-`rake db:schema:load`
-`rake db:migrate`
-`rake db:seed`
-`rails s`
+* `rake db:drop`
+* `rake db:create`
+* `rake db:schema:load`
+* `rake db:migrate`
+* `rake db:seed`
+* `rails s`
 
 After that my db was back, up and running and visible on the pages.
