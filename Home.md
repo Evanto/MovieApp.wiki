@@ -1,5 +1,5 @@
 This app worked fine on Windows. However, when I cloned the repo under Vagrant on Ubuntu and ran the server, I saw an error on the localhost:3000:
-<p>**ActiveRecord::PendingMigrationError**</p>
+**ActiveRecord::PendingMigrationError**
 **migrations are pending. To resolve this issue, run: bin/rails db:migrate RAILS_ENV=development**
 
 Because of this bug rake db:seed din´t work (while rake db:migrate was fine), so no database in the views. 
